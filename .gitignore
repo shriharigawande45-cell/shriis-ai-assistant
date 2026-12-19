@@ -1,0 +1,56 @@
+# User and application private state
+memory.txt
+chat_history.db
+chat_history.db-*
+*.db
+*.db-shm
+*.db-wal
+chats/
+chat_history/
+local_data/
+uploads/
+private/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+
+# Downloaded/install artifacts and generated speech
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.wav
+*.mp3
+*.ogg
+*.webm
+*.log
+
+# Local backups and archives
+*backup*/
+app_v*.py
+backups/
+*.zip
+*.7z
+*.tar.gz
+
+# Screenshot/document samples may contain personal information; add only reviewed assets
+*.pdf
+*.docx
+*.xlsx
+*.csv
+!examples/sample_public.csv
+!docs/screenshots/.gitkeep
+
+# Operating system
+Thumbs.db
+.DS_Store

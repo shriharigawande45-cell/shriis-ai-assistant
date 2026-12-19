@@ -1,0 +1,11 @@
+# Version ranges are not a lockfile; validate updated dependencies on your machine.
+streamlit>=1.41,<2
+ollama
+pypdf
+python-docx
+openpyxl
+ddgs
+faster-whisper
+pyttsx3
+# Workaround for faster-whisper 1.2.1 compatibility with PyAV 19.
+av>=11,<19
